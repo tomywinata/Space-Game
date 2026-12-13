@@ -7,7 +7,9 @@ serta overlay PAUSED/BACK.
 
 ## Cara main
 
-Buka **`spacegame.html`** di root repo pada browser apa pun — file tunggal,
+**Online:** buka langsung **https://tomywinata.github.io/Space-Game/** (GitHub Pages, entry point `index.html`).
+
+**Offline:** buka **`spacegame.html`** di root repo pada browser apa pun — file tunggal,
 seluruh game + Phaser sudah tertanam di dalamnya, tanpa internet, tanpa server.
 
 | Aksi | Kontrol |
